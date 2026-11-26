@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Husky LED Control
+Comment=Controle nativo de iluminação RGB do teclado Husky (Linux)
+Exec=/home/fox/.local/bin/husky-led-control.py
+Icon=/home/fox/.local/share/husky-led/icon.png
+Terminal=false
+Type=Application
+Categories=Utility;Settings;HardwareSettings;
+Keywords=husky;teclado;keyboard;rgb;led;
